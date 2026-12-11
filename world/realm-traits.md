@@ -23,7 +23,7 @@ Freezing blizzards rage over this realm's arctic regions.
 - All surface combat is affected by Snow Storm.
 - Units in these provinces suffer Arctic Blizzards.
 
-- Combat property: At the end of the attacker's Turn: All non-Frostling Transformation units suffer 6 Frost Damages. 90% base chance of all Wet units suffering Frozen.
+- Combat property: At the end of the attacker's Turn: All non-Frostling Transformation units suffer 6 Frost Damage. 90% base chance of all Wet units suffering Frozen.
 - Display: Units in this Province suffer: Arctic Blizzards; Snow Storm in combat
 - Property: This unit is in an Arctic Blizzard and subject to the following: This Unit Cannot Regenerate. This Unit suffers -1 Vision Range. This Unit gains Universal Camouflage.
 
@@ -201,7 +201,7 @@ DLC: Base
 
 This realm features unusually powerful free cities, which have grown into city states of their own right with a pride to match.
 
-- Free Cities start with +5 Populations.
+- Free Cities start with +5 Population.
 - Whispering Stone Strength is reduced by -50%.
 
 
@@ -1383,9 +1383,9 @@ Volcanic activity rages beneath this realm's desolate regions.
 - All surface combat in desolate Provinces is affected by Volcanic Eruptions.
 - Units in desolate Provinces suffer Volcanic Heat.
 
-- Combat property: Every 2 Turns, a marker is placed. Then, after 1 Turns the ground will erupt and units within 1 of the marker will suffer 10 Physical Damages and 10 Fire Damages. Random affected hexes will gain On Fire.
+- Combat property: Every 2 Turns, a marker is placed. Then, after 1 Turns the ground will erupt and units within 1 of the marker will suffer 10 Physical Damage and 10 Fire Damage. Random affected hexes will gain On Fire.
 - Display: Units in this Province suffer: Volcanic Heat; Volcanic Eruptions in combat
-- Marker: When this expires, the ground will erupt and units within 1 will suffer 10 Physical Damages and 10 Fire Damages. The target hexes will gain On Fire.
+- Marker: When this expires, the ground will erupt and units within 1 will suffer 10 Physical Damage and 10 Fire Damage. The target hexes will gain On Fire.
 - Unit property: This unit is in a province affected by volcanic activity and subject to the following: This unit Cannot Regenerate. This unit suffers -3 Fire Protection, but gains +3 Frost Protection.
 
 ## Ward of the Archons

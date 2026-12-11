@@ -19,21 +19,21 @@
 (type normal; DLC Base)
 
 
-- **Command** (accuracy Always Hits, range 4, single-use action): Target friendly non-Hero unit regains its Action Points. Cooldown: 2 Turns. Requires: Support, Can't be refreshed
+- **Command** (accuracy Always Hits, range 4, single-use action): Target friendly non-Hero unit regains its Action Points. Cooldown: 2 Turns. Starts on cooldown: 1 Turns. Requires: Support, Can't be refreshed
 
 ## Coordinated Command
 
 (type normal; requires Command; can't be taken with Decisive Command; DLC Base)
 
 
-- **Coordinated Command** (accuracy Always Hits, range 4, single-use action): Target friendly non-Hero unit regains its Action Points. This effect jumps to 1 additional target within 3 hexes. Cooldown: 2 Turns. Requires: Support, Can't be refreshed
+- **Coordinated Command** (accuracy Always Hits, range 4, single-use action): Target friendly non-Hero unit regains its Action Points. This effect jumps to 1 additional target within 3 hexes. Cooldown: 2 Turns. Starts on cooldown: 1 Turns. Requires: Support, Can't be refreshed
 
 ## Decisive Command
 
 (type normal; requires Command; can't be taken with Coordinated Command; DLC Base)
 
 
-- **Decisive Command** (accuracy Always Hits, range 4, free action): Target friendly non-Hero unit regains its Action Points. Cooldown: 2 Turns. Requires: Support, Can't be refreshed
+- **Decisive Command** (accuracy Always Hits, range 4, free action): Target friendly non-Hero unit regains its Action Points. Cooldown: 2 Turns. Starts on cooldown: 1 Turns. Requires: Support, Can't be refreshed
 
 ## Defensive Formation
 

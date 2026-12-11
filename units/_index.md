@@ -152,7 +152,7 @@ Source lists the tomes and cultures that unlock a unit; blank = racial, summoned
 | [Guardian](guardian.md) | 2 | 80 | 5 | 2 | 120 Draft 100 Gold | Culture: Architect / Architects of Astral; Culture: Architect / Architects of Chaos; Culture: Architect / Architects of Materium; Culture: Architect / Architects of Nature; Culture: Architect / Architects of Order; Culture: Architect / Architects of Shadow | ARCHONPROPHECY |
 | [Halberdier](halberdier.md) | 2 | 80 | 3 | 1 | 120 Draft 100 Gold | Culture: Industrious | Base |
 | [Healing Spire](healing-spire.md) | 2 | 80 | 2 | 2 | 140 Draft 110 Gold |  | Base |
-| [Hoarfrost Manta](hoarfrost-manta.md) | 2 | 40 | 0 | 1 | 120 Draft 100 Gold |  | SILVERSEAS |
+| [Hoarfrost Manta](hoarfrost-manta.md) | 2 | 50 | 0 | 2 | 120 Draft 100 Gold |  | SILVERSEAS |
 | [Houndmaster](houndmaster.md) | 2 | 55 | 1 | 1 | 120 Draft 100 Gold | Tome: Tome of the Horde | Base |
 | [Hunter Spider](hunter-spider.md) | 2 | 75 | 2 | 1 | 100 Draft 90 Gold |  | Base |
 | [Ice Spider](ice-spider.md) | 2 | 75 | 2 | 2 | 120 Draft 100 Gold |  | Base |
@@ -370,7 +370,7 @@ Source lists the tomes and cultures that unlock a unit; blank = racial, summoned
 | [White Wolf](white-wolf.md) | 4 | 130 | 5 | 3 | 300 Draft 200 Gold |  | Base |
 | [Wrangler Ogre](wrangler-ogre.md) | 4 | 100 | 3 | 5 | 300 Draft 200 Gold |  | GIANTKINGS |
 | [Abominable Mistling](abominable-mistling.md) | 5 | 150 | 7 | 7 | 400 Draft 300 Gold |  | SECRETSOFTHEARCHMAGES |
-| [Ancient Hoarfrost Manta](ancient-hoarfrost-manta.md) | 5 | 150 | 7 | 7 | 400 Draft 300 Gold |  | SILVERSEAS |
+| [Ancient Hoarfrost Manta](ancient-hoarfrost-manta.md) | 5 | 140 | 5 | 6 | 400 Draft 300 Gold |  | SILVERSEAS |
 | [Astra](astra.md) | 5 | 150 | 7 | 6 | 400 Draft 300 Gold |  | ARCHONPROPHECY |
 | [Avatar of the Cosmos](avatar-of-the-cosmos.md) | 5 | 150 | 7 | 7 | 400 Draft 400 Gold |  | SECRETSOFTHEARCHMAGES |
 | [Balor](balor.md) | 5 | 160 | 7 | 6 | 400 Draft 300 Gold |  | Base |

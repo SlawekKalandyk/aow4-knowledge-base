@@ -106,7 +106,7 @@ Unlocks the spell: Fanfare of Mercy.
 
 DLC: SILVERSEAS
 
-- Trade Routes between your Cities and Outposts grant +3 Imperiums.
+- Trade Routes between your Cities and Outposts grant +3 Imperium.
 - When obtaining this Artifact for the first time, you unlock 2 random high Tier Empire Skills.
 
 ## Lithorine Globe
@@ -126,7 +126,7 @@ DLC: GIANTKINGS
 - +10 Gold if you have a Materium Affinity Tome in your library.
 - +10 Draft if you have a Chaos Affinity Tome in your library.
 - +10 Knowledge if you have a Shadow Affinity Tome in your library.
-- +10 Manas if you have an Astral Affinity Tome in your library.
+- +10 Mana if you have an Astral Affinity Tome in your library.
 - For dual affinity Tomes these bonuses are halved.
 
 ## Lithorine Scroll
@@ -149,7 +149,7 @@ DLC: GIANTKINGS
 Blessing of Flame
 Unit has:
 
-- +3 Fire Damages on base attacks, increased for Single Shot attacks.
+- +3 Fire Damage on base attacks, increased for Single Shot attacks.
 - +1 Resistance
 - +5 Fire Protection
 - Vengeful Flames

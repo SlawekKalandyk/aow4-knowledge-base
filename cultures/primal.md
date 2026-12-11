@@ -46,7 +46,7 @@ Your people worship the Storm Crow, bestowing benefits to your culture:
 - Start in the Grasslands.
 - Grassland provinces are Favored Terrain and gain:
 
-- +2 Manas
+- +2 Mana
 
 - Access to the Primal Crow summon.
 - Units have:

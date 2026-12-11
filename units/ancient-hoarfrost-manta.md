@@ -1,7 +1,7 @@
 # Ancient Hoarfrost Manta
 
 - Tier: 5
-- HP 150 | Defense 7 | Resistance 7 | Status resistance 11
+- HP 140 | Defense 5 | Resistance 6 | Status resistance 11
 - Movement 40 | Combat speed 5
 - Cost: 400 Draft 300 Gold | Upkeep: 60 Gold 7 Imperium
 - DLC: SILVERSEAS
@@ -9,7 +9,7 @@
 
 ## Abilities
 
-- **Ice Blast** (damage 50 Frost, accuracy 90%, range 6, single-use action): Single magical attack at target unit. Chilled: Inflicts 2 stacks of Chilled for 3 Turns. Affected by Line of Sight rules. Cannot be used when within an enemy Zone of Control. Requires: Base, Magic, Single Shot
+- **Ice Blast** (damage 50 Frost, accuracy 90%, range 4, single-use action): Single magical attack at target unit. Chilled: Inflicts 2 stacks of Chilled for 3 Turns. Affected by Line of Sight rules. Cannot be used when within an enemy Zone of Control. Requires: Base, Magic, Single Shot
 - **Freezing Ray** (damage 61 Frost, accuracy Always Hits, range 6, full action): Target enemy unit: Sustains damage. Has a base 120% chance of becoming Frozen for 1 Turn. If resisted, instead inflict 3 Chilled for 3 Turns. Cannot be used when within an enemy Zone of Control. Cooldown: 1 Turns. Requires: Debuff, Magic, Single Shot
 - **Sleet Storm** (damage 28 Frost, accuracy Always Hits, range 6, full action): Deal damage to enemy units in a 2-hex radius. Chilled: Base 120% chance of inflicting Chilled for 3 Turns. Wet: Inflicts Wet. Cannot be used when within an enemy Zone of Control. Cooldown: 1 Turns. Requires: Debuff, Magic
 - **Defense Mode**: This unit ends its turn and goes into a defensive mode. The unit: Extends its Zone of Control to all adjacent hexes. Gains +2 Defense. Gains +2 Resistance. Becomes immune to Flanking.

@@ -27,7 +27,7 @@ A powerful Wizard seeking dominion over a new realm.
 A powerful Wizard seeking dominion over a new realm.
 
 - Wizard Kings have access to unique Combat Spell enhancing hero skills.
-- All Conduits grant +2 Manas.
+- All Conduits grant +2 Mana.
 - Start with +10 Combat Casting Points and +10 World Map Casting Points.
 - Wizard Kings start with the Channeling Ritual ability in Combat.
 - Wizard Kings are Wizard Governors.
@@ -107,6 +107,6 @@ A formidable Giant who harnesses the elemental force of the Fire, Rock, Storm, o
 - **Rock Giant King** (Giant King, DLC GIANTKINGS): An adamant Giant who sculpts realms by raising mountains. Capital city starts with Wizard Tower: Item Forge. Has the Summon Rock Runestele spell. Provinces with Mountains or Stalagmites provide +3 Production. Giant Kings are Giant King Governors. Giant Kings have a 5 Mana Unit Upkeep and cannot equip Mount items.
 - **Fire Giant King** (Giant King, DLC GIANTKINGS): A searing Giant who cleaves realms by molding lava. Capital city starts with Wizard Tower: Item Forge. Has the Summon Lava Runestele spell. Can build Farms on Ashlands. Provinces with Lava or Lava Chasms provide +2 Production and don't apply the extra City Stability penalty normally found in these. Giant Kings are Giant King Governors. Giant Kings have a 5 Mana Unit Upkeep and cannot equip Mount items.
 - **Storm Giant King** (Giant King, DLC GIANTKINGS): A thunderous Giant who levels realms by flattening peaks. Capital city starts with Wizard Tower: Item Forge. Has the Summon Storm Runestele spell. Provinces with Rivers or Water provide +2 Food and +1 Mana. Giant Kings are Giant King Governors. Giant Kings have a 5 Mana Unit Upkeep and cannot equip Mount items.
-- **Frost Giant King** (Giant King, DLC GIANTKINGS): An icy Giant who freezes realms by shaping glaciers. Capital city starts with Wizard Tower: Item Forge. Has the Summon Ice Runestele spell. Can build Farms on Snow. Provinces with Snow or Ice provide +2 Manas. Giant Kings are Giant King Governors. Giant Kings have a 5 Mana Unit Upkeep and cannot equip Mount items.
+- **Frost Giant King** (Giant King, DLC GIANTKINGS): An icy Giant who freezes realms by shaping glaciers. Capital city starts with Wizard Tower: Item Forge. Has the Summon Ice Runestele spell. Can build Farms on Snow. Provinces with Snow or Ice provide +2 Mana. Giant Kings are Giant King Governors. Giant Kings have a 5 Mana Unit Upkeep and cannot equip Mount items.
 - **Elder Vampire Pureblood** (Elder Vampire, DLC THRONESOFBLOOD): A Vampire descended from the Archvampires of Drevanya. Has unique appearance options.
 - **Elder Vampire Hybrid** (Elder Vampire, DLC THRONESOFBLOOD): A Vampire descended from one of the many races who inhabit the Astral Sea. Can be of any form.

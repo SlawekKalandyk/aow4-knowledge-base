@@ -4,7 +4,7 @@
 
 (Bronze Ancient Wonder; DLC Base; node: quarry +20 Production)
 
-- +2 Manas per Quarry in City Domain.
+- +2 Mana per Quarry in City Domain.
 - Adds the Stormscale Serpent and Plague Serpent units to the Rally of the Lieges.
 - Unit unlocks: [Stormscale Serpent](../units/stormscale-serpent.md), [Plague Serpent](../units/plague-serpent.md)
 - Combat enchantment: Gorgon's Curse: At the start of battle, a unit is secretly chosen to be the target of the curse. This target will become Stunned in 2 Turns if it is still alive, and a new target will then be chosen.
@@ -39,7 +39,7 @@
 
 (Bronze Ancient Wonder; DLC THRONESOFBLOOD; node: research_post +10 Mana +10 Knowledge)
 
-- +2 Manas per Research Post in City Domain.
+- +2 Mana per Research Post in City Domain.
 - Adds the Shrieking Bat unit to the Rally of the Lieges.
 - If Thralls are available, the Thrall Sacrifice action on this structure becomes available to permanently gain +10 World Map Casting Points and +10 Combat Casting Points from this structure.
 - Unit unlocks: [Shrieking Bat](../units/shrieking-bat.md)
@@ -48,7 +48,7 @@
 
 (Bronze Ancient Wonder; DLC Base; node: conduit +20 Mana)
 
-- +2 Manas per Conduit in City Domain.
+- +2 Mana per Conduit in City Domain.
 - Adds the Astral Keeper unit to the Rally of the Lieges.
 - Unit unlocks: [Astral Keeper](../units/astral-keeper.md)
 
@@ -83,7 +83,7 @@
 
 (Gold Ancient Wonder; DLC GIANTKINGS; node: mine +30 Gold)
 
-- All owned Provinces adjacent to this Ancient Wonder gain +2 Imperiums additional income.
+- All owned Provinces adjacent to this Ancient Wonder gain +2 Imperium additional income.
 - Adds the Rock Giant and Storm Giant to Rally of the Lieges.
 - Unit unlocks: [Rock Giant](../units/rock-giant.md), [Storm Giant](../units/storm-giant.md)
 
@@ -142,7 +142,7 @@
 
 (Gold Ancient Wonder; DLC Base; node: forester +15 Food +15 Production)
 
-- +2 Manas and +2 Knowledge per Forester in City Domain.
+- +2 Mana and +2 Knowledge per Forester in City Domain.
 - Adds Entwined Thrall, Entwined Protector, and Entwined Scourge to the Rally of the Lieges.
 - Unit unlocks: [Entwined Thrall](../units/entwined-thrall.md), [Entwined Protector](../units/entwined-protector.md), [Entwined Scourge](../units/entwined-scourge.md)
 - Combat enchantment: Nature Leeching: The defending Horned God is leeching power from the surrounding nature. Each Turn, all Flora Obstacle obstacles within a 2-hex range are consumed, healing the Horned God +10 HP and granting 1 Strengthened for 3 Turns.
@@ -213,11 +213,11 @@ A City with 3 Provinces adjacent to this Landmark gain:
 
 Provinces adjacent to this Landmark gain:
 
-- +5 Manas and +10 Draft.
+- +5 Mana and +10 Draft.
 - The Scorching Stench of Suffering [Combat] Combat Enchantment.
 A City with 3 Provinces adjacent to this Landmark gains:
 
-- +2 Manas and +5 Draft per Province with Chasm or Lava in the Domain.
+- +2 Mana and +5 Draft per Province with Chasm or Lava in the Domain.
 - The City's owner gains the Brimstone Bind [Combat] Debuff Spell.
 - Spell unlocks/rewards: [Brimstone Bind](../spells/brimstone-bind.md)
 
@@ -228,7 +228,7 @@ A City with 3 Provinces adjacent to this Landmark gains:
 Provinces adjacent to this Landmark gain:
 
 - +5 Food.
-- A Farm in this province grants +5 Manas.
+- A Farm in this province grants +5 Mana.
 - The Celestial Rain [Combat] Combat Enchantment.
 A City with 3 Provinces adjacent to this Landmark gains:
 
@@ -243,7 +243,7 @@ A City with 3 Provinces adjacent to this Landmark gains:
 Provinces adjacent to this Landmark gain:
 
 - +10 City Stability.
-- A Research Post in this province grants +2 Imperiums.
+- A Research Post in this province grants +2 Imperium.
 A City with 3 Provinces adjacent to this Landmark gain:
 
 - The Governor of the City gains 10 Renown every Turn.
@@ -285,7 +285,7 @@ A City with 3 Provinces adjacent to this Landmark gain:
 
 Provinces adjacent to this Landmark gain:
 
-- +3 Manas and +3 Knowledge.
+- +3 Mana and +3 Knowledge.
 - Allows the construction of a Conduit.
 - The Elemental Attunement [Combat] Combat Enchantment.
 A City with 3 Provinces adjacent to this Landmark gains:
@@ -301,7 +301,7 @@ A City with 3 Provinces adjacent to this Landmark gains:
 
 Provinces adjacent to this Landmark gain:
 
-- +5 Food and +3 Manas.
+- +5 Food and +3 Mana.
 - A Conduit in the Province grants +5 City Stability and +5 Food.
 - Misty.
 A City with 3 Provinces adjacent to this Landmark gains:
@@ -345,7 +345,7 @@ A City with 3 Provinces adjacent to this Landmark gains:
 Provinces adjacent to this Landmark gain:
 
 - +5 Food.
-- +5 Manas.
+- +5 Mana.
 - A Farm in this province grants +5 Knowledge additional income.
 A City with 3 Provinces adjacent to this Landmark gains:
 
@@ -363,7 +363,7 @@ A City with 3 Provinces adjacent to this Landmark gains:
 
 Provinces adjacent to this Landmark gain:
 
-- +10 Manas.
+- +10 Mana.
 - The Volcanic Eruptions [Combat] Combat Enchantments.
 - mUnit in the Province gain Volcanic Heat.
 A City with 3 Provinces adjacent to this Landmark gains:
@@ -402,7 +402,7 @@ A City with 3 Provinces adjacent to this Landmark gains:
 
 (Silver Ancient Wonder; DLC Base; node: research_post +25 Knowledge)
 
-- +2 Manas, +2 Knowledge, and +1 Soul (if obtainable) for each Hero in Crypt.
+- +2 Mana, +2 Knowledge, and +1 Soul (if obtainable) for each Hero in Crypt.
 - Adds the Corrupt Soul unit to the Rally of the Lieges.
 - Unit unlocks: [Corrupt Soul](../units/corrupt-soul.md)
 - Combat enchantment: Haunted Coffins: Whenever a Sarcophacus obstacle is destroyed, it summons a Skeleton on the defender's side until the end of combat.
@@ -572,7 +572,7 @@ If left unchecked, they will grow in strength, expand their territory, and send 
 Unique global effect:
 
 - +15 Combat Casting Points.
-- Combat enchantment: Archon Martyrdom: When a defending unit dies, all adjacent hostile units suffer 15 Spirit Damages and have 90% base chance of suffering Condemned.
+- Combat enchantment: Archon Martyrdom: When a defending unit dies, all adjacent hostile units suffer 15 Spirit Damage and have 90% base chance of suffering Condemned.
 
 ## Astral Dew
 
@@ -599,7 +599,7 @@ Unique global effect:
 Unique global effect:
 
 - Hurry Recruitment for Units is 25% cheaper.
-- Combat enchantment: Arcanium Tremors: Every 2 Turns, all non-Floating and non-Flying attacking units suffer 20 Physical Damages.
+- Combat enchantment: Arcanium Tremors: Every 2 Turns, all non-Floating and non-Flying attacking units suffer 20 Physical Damage.
 
 ## Blood Glass
 

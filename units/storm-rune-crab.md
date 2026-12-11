@@ -9,7 +9,7 @@
 
 ## Abilities
 
-- **Melee Strike** (damage 7 Physical 7 Lightning, accuracy 100%, range 1, repeating action): Strikes target enemy unit. Piercing: Ignore 50% of the target's Defense. Electrified: Base 90% chance of inflicting Electrified for 3 Turns. Requires: Melee, Base
+- **Melee Strike** (damage 7 Physical 7 Lightning, accuracy 100%, range 1, repeating action): Strikes target enemy unit. Electrified: Base 90% chance of inflicting Electrified for 3 Turns. Sundered Defense: Base 120% chance of inflicting Sundered Defense for 3 Turns. Requires: Melee, Base
 - **Storming Defense** (damage 22 Lightning, accuracy Always Hits, range 0, single-use action): Enemy units in a 1-hex radius: Sustain damage. Gain 2 Electrified for 3 Turns. Become Wet for 3 Turns. Enter Defense Mode. Cooldown: 1 Turns. Requires: Magic
 - **Defense Mode: Shield Wall**: This unit ends its turn and goes into a defensive mode: Extends its Zone of Control to all adjacent hexes. +2 Defense. +2 Resistance. Immune to Flanking. All adjacent friendly units gain +3 Defense.
 

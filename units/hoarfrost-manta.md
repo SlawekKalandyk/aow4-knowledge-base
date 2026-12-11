@@ -1,7 +1,7 @@
 # Hoarfrost Manta
 
 - Tier: 2
-- HP 40 | Defense 0 | Resistance 1 | Status resistance 0
+- HP 50 | Defense 0 | Resistance 2 | Status resistance 0
 - Movement 40 | Combat speed 5
 - Cost: 120 Draft 100 Gold | Upkeep: 12 Gold
 - DLC: SILVERSEAS
@@ -10,7 +10,7 @@
 ## Abilities
 
 - **Frost Bolts** (damage 12 Frost, accuracy 90%, range 4, repeating action): Unleashes a magical bolt at target enemy. Chilled: Base 60% chance of inflicting Chilled for 3 Turns. Affected by Line of Sight rules. Cannot be used when within an enemy Zone of Control. Requires: Magic, Base
-- **Chilling Ray** (damage 35 Frost, accuracy Always Hits, range 6, full action): Target enemy unit suffers damage. Inflicts Chilled for 3 Turns. Has a base 90% chance of inflicting 2 additional Chilled. Cannot be used when within an enemy Zone of Control. Cooldown: 1 Turns. Requires: Debuff, Magic, Single Shot
+- **Chilling Ray** (damage 30 Frost, accuracy Always Hits, range 6, full action): Target enemy unit suffers damage. Inflicts Chilled for 3 Turns. Has a base 90% chance of inflicting 2 additional Chilled. Cannot be used when within an enemy Zone of Control. Cooldown: 1 Turns. Requires: Debuff, Magic, Single Shot
 - **Defense Mode**: This unit ends its turn and goes into a defensive mode. The unit: Extends its Zone of Control to all adjacent hexes. Gains +2 Defense. Gains +2 Resistance. Becomes immune to Flanking.
 
 ## Passives
